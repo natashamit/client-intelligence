@@ -1,0 +1,9 @@
+client_id,segment,prior_revenue_usd,current_revenue_usd
+C001,Enterprise,1000,1400
+C002,Midmarket,800,600
+C003,Small business,450,0
+C004,Midmarket,0,300
+C005,Midmarket,500,500
+C006,Enterprise,1500,1800
+C007,Small business,200,0
+C008,Enterprise,0,700
